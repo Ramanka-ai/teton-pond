@@ -105,12 +105,8 @@ export const register: Register = on => {
 
       if (wanted !== mode) {
         mode = wanted
-        const set = await $.theme.set(look(wanted))
-
-
-        if (!set.isDrawn) {
-          $.ui.log('teton-pond: ' + set.reason)
-        }
+        // Where no app is attached yet to draw it, the theme stands and draws once one is.
+        await $.theme.set(look(wanted))
       }
       $.ui.invalidate('ui.render')
     }
