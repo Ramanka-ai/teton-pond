@@ -1,0 +1,5 @@
+{
+  "name": "teton-pond",
+  "owner": { "name": "teton-pond" },
+  "plugins": [{ "name": "teton-pond", "source": "./" }]
+}
